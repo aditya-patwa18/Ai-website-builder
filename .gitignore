@@ -7,6 +7,5 @@ laravel/bootstrap/cache/*.php
 laravel/public/storage
 laravel/storage/app/public/projects
 *.pdf
-sample.md
 laravel/database/*.sqlite
 laravel/storage/logs/*.log
